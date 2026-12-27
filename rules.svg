@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1180" font-family="'Segoe UI', Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1400" font-family="'Segoe UI', Arial, sans-serif">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050b1a"/>
@@ -43,9 +43,9 @@
   </defs>
 
   <!-- Background -->
-  <rect width="900" height="1180" fill="url(#bg)"/>
+  <rect width="900" height="1400" fill="url(#bg)"/>
 
-  <!-- Animated background particles (blue accent) -->
+  <!-- Animated background particles -->
   <g opacity="0.14">
     <circle cx="120" cy="150" r="4" fill="#4da6ff">
       <animate attributeName="cy" values="150;280;150" dur="7s" repeatCount="indefinite"/>
@@ -55,12 +55,12 @@
       <animate attributeName="cy" values="250;120;250" dur="6s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.3;1;0.3" dur="6s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="350" cy="1050" r="5" fill="#4da6ff">
-      <animate attributeName="cy" values="1050;930;1050" dur="8s" repeatCount="indefinite"/>
+    <circle cx="350" cy="1250" r="5" fill="#4da6ff">
+      <animate attributeName="cy" values="1250;1130;1250" dur="8s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.2;0.8;0.2" dur="8s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="680" cy="980" r="3" fill="#7ec8ff">
-      <animate attributeName="cy" values="980;1100;980" dur="5s" repeatCount="indefinite"/>
+    <circle cx="680" cy="1180" r="3" fill="#7ec8ff">
+      <animate attributeName="cy" values="1180;1300;1180" dur="5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.2;0.7;0.2" dur="5s" repeatCount="indefinite"/>
     </circle>
     <circle cx="200" cy="600" r="3" fill="#4da6ff">
@@ -71,7 +71,7 @@
 
   <!-- ====== HEADER ====== -->
 
-  <!-- Garry's Mod icon (blue variant) -->
+  <!-- Garry's Mod icon -->
   <g transform="translate(450, 58)">
     <rect x="-34" y="-34" width="68" height="68" rx="13" fill="url(#gmodGrad)" stroke="#7ec8ff" stroke-width="2">
       <animate attributeName="stroke-opacity" values="1;0.5;1" dur="2.5s" repeatCount="indefinite"/>
@@ -111,12 +111,12 @@
 
   <!-- Update timestamp -->
   <text x="450" y="220" text-anchor="middle" font-size="12" fill="#7fa8d4" font-style="italic" letter-spacing="1">
-    последний upd 27.12.2026 21:20
+    последний upd 27.12.2026 18:17
   </text>
 
   <!-- ====== RULE CARDS ====== -->
 
-  <!-- Rule 1 -->
+  <!-- Rule 1: y=246, h=88 -->
   <g filter="url(#cardShadow)">
     <rect x="50" y="246" width="800" height="88" rx="14" fill="url(#cardGrad)" stroke="#4da6ff" stroke-width="1.8"/>
     <rect x="50" y="246" width="6" height="88" rx="3" fill="#4da6ff" opacity="0.95"/>
@@ -128,7 +128,7 @@
     <text x="128" y="332" font-size="12" fill="#b8cfe8">предупреждение, после — человек творивший хуйню галит.</text>
   </g>
 
-  <!-- Rule 2 -->
+  <!-- Rule 2: y=348, h=74 -->
   <g filter="url(#cardShadow)">
     <rect x="50" y="348" width="800" height="74" rx="14" fill="url(#cardGrad)" stroke="#7ec8ff" stroke-width="1.8"/>
     <rect x="50" y="348" width="6" height="74" rx="3" fill="#7ec8ff" opacity="0.95"/>
@@ -139,90 +139,95 @@
     <text x="128" y="412" font-size="12" fill="#b8cfe8">посчитал, прыгать запрещено.</text>
   </g>
 
-  <!-- Rule 2.1 -->
+  <!-- Rule 2.1: y=436, h=82 -->
   <g filter="url(#cardShadow)">
-    <rect x="75" y="436" width="750" height="64" rx="12" fill="url(#subGrad)" stroke="#7ec8ff" stroke-width="1.2" stroke-dasharray="6,4"/>
+    <rect x="75" y="436" width="750" height="82" rx="12" fill="url(#subGrad)" stroke="#7ec8ff" stroke-width="1.2" stroke-dasharray="6,4"/>
     <text x="105" y="460" font-size="14" font-weight="700" fill="#7ec8ff">2.1. Прыгать можно если маньяк прыгнул</text>
     <text x="105" y="478" font-size="12" fill="#b8cfe8">Если маньяк прыгнул и выживший заметил это, выживший имеет право</text>
     <text x="105" y="494" font-size="12" fill="#b8cfe8">прыгнуть в ответ (если в погоне), если это не в погоне, то маньяк</text>
+    <text x="105" y="510" font-size="12" fill="#b8cfe8">получает наказание или предупреждение.</text>
   </g>
 
-  <!-- Rule 3 -->
+  <!-- Rule 3: y=532, h=74 -->
   <g filter="url(#cardShadow)">
-    <rect x="50" y="514" width="800" height="74" rx="14" fill="url(#cardGrad)" stroke="#4da6ff" stroke-width="1.8"/>
-    <rect x="50" y="514" width="6" height="74" rx="3" fill="#4da6ff" opacity="0.95"/>
-    <circle cx="92" cy="551" r="20" fill="#4da6ff" opacity="0.95"/>
-    <text x="92" y="558" text-anchor="middle" font-size="18" font-weight="900" fill="#0a1730">3</text>
-    <text x="128" y="540" font-size="16" font-weight="700" fill="#7ec8ff">Запрещено брать оружие из меню (Q)</text>
-    <text x="128" y="562" font-size="12" fill="#b8cfe8">Если игрок взял оружие во время катки — предупреждение</text>
-    <text x="128" y="578" font-size="12" fill="#b8cfe8">и он обязан умереть/ресетнутся.</text>
+    <rect x="50" y="532" width="800" height="74" rx="14" fill="url(#cardGrad)" stroke="#4da6ff" stroke-width="1.8"/>
+    <rect x="50" y="532" width="6" height="74" rx="3" fill="#4da6ff" opacity="0.95"/>
+    <circle cx="92" cy="569" r="20" fill="#4da6ff" opacity="0.95"/>
+    <text x="92" y="576" text-anchor="middle" font-size="18" font-weight="900" fill="#0a1730">3</text>
+    <text x="128" y="558" font-size="16" font-weight="700" fill="#7ec8ff">Запрещено брать оружие из меню (Q)</text>
+    <text x="128" y="580" font-size="12" fill="#b8cfe8">Если игрок взял оружие во время катки — предупреждение</text>
+    <text x="128" y="596" font-size="12" fill="#b8cfe8">и он обязан умереть/ресетнутся.</text>
   </g>
 
-  <!-- Rule 3.1 -->
+  <!-- Rule 3.1: y=620, h=58 -->
   <g filter="url(#cardShadow)">
-    <rect x="75" y="602" width="750" height="48" rx="12" fill="url(#subGrad)" stroke="#4da6ff" stroke-width="1.2" stroke-dasharray="6,4"/>
-    <text x="105" y="624" font-size="14" font-weight="700" fill="#7ec8ff">3.1. Маньяку запрещено менять оружие во время катки,</text>
-    <text x="105" y="642" font-size="12" fill="#b8cfe8">только по согласию хоста.</text>
+    <rect x="75" y="620" width="750" height="58" rx="12" fill="url(#subGrad)" stroke="#4da6ff" stroke-width="1.2" stroke-dasharray="6,4"/>
+    <text x="105" y="644" font-size="14" font-weight="700" fill="#7ec8ff">3.1. Маньяку запрещено менять оружие во время катки,</text>
+    <text x="105" y="664" font-size="12" fill="#b8cfe8">только по согласию хоста.</text>
   </g>
 
-  <!-- Rule 4 -->
+  <!-- Rule 4: y=692, h=88 -->
   <g filter="url(#cardShadow)">
-    <rect x="50" y="664" width="800" height="88" rx="14" fill="url(#cardGrad)" stroke="#7ec8ff" stroke-width="1.8"/>
-    <rect x="50" y="664" width="6" height="88" rx="3" fill="#7ec8ff" opacity="0.95"/>
-    <circle cx="92" cy="708" r="20" fill="#7ec8ff" opacity="0.95"/>
-    <text x="92" y="715" text-anchor="middle" font-size="18" font-weight="900" fill="#0a1730">4</text>
-    <text x="128" y="696" font-size="16" font-weight="700" fill="#7ec8ff">Запрещено долго прятаться в кустах и углах</text>
-    <text x="128" y="718" font-size="12" fill="#b8cfe8">Только во время погони можно по тихому спрятаться, и сидеть там</text>
-    <text x="128" y="734" font-size="12" fill="#b8cfe8">долго нельзя. В наказание маньяк может нанести урон вне погони.</text>
+    <rect x="50" y="692" width="800" height="88" rx="14" fill="url(#cardGrad)" stroke="#7ec8ff" stroke-width="1.8"/>
+    <rect x="50" y="692" width="6" height="88" rx="3" fill="#7ec8ff" opacity="0.95"/>
+    <circle cx="92" cy="736" r="20" fill="#7ec8ff" opacity="0.95"/>
+    <text x="92" y="743" text-anchor="middle" font-size="18" font-weight="900" fill="#0a1730">4</text>
+    <text x="128" y="724" font-size="16" font-weight="700" fill="#7ec8ff">Запрещено долго прятаться в кустах и углах</text>
+    <text x="128" y="746" font-size="12" fill="#b8cfe8">Только во время погони можно по тихому спрятаться, и сидеть там</text>
+    <text x="128" y="762" font-size="12" fill="#b8cfe8">долго нельзя. В наказание маньяк может нанести урон вне погони.</text>
   </g>
 
-  <!-- Rule 5 -->
+  <!-- Rule 5: y=794, h=88 -->
   <g filter="url(#cardShadow)">
-    <rect x="50" y="766" width="800" height="88" rx="14" fill="url(#cardGrad)" stroke="#4da6ff" stroke-width="1.8"/>
-    <rect x="50" y="766" width="6" height="88" rx="3" fill="#4da6ff" opacity="0.95"/>
-    <circle cx="92" cy="810" r="20" fill="#4da6ff" opacity="0.95"/>
-    <text x="92" y="817" text-anchor="middle" font-size="18" font-weight="900" fill="#0a1730">5</text>
-    <text x="128" y="798" font-size="16" font-weight="700" fill="#7ec8ff">Запрещено долго сидеть в недоступном месте</text>
-    <text x="128" y="820" font-size="12" fill="#b8cfe8">Сидеть за дверью которая не открывается из за вас долго нельзя,</text>
-    <text x="128" y="836" font-size="12" fill="#b8cfe8">максимум можно сидеть 3 минуты, по истечению таймера</text>
-    <text x="128" y="852" font-size="12" fill="#b8cfe8">выживший обязан выйти из укрытия.</text>
+    <rect x="50" y="794" width="800" height="88" rx="14" fill="url(#cardGrad)" stroke="#4da6ff" stroke-width="1.8"/>
+    <rect x="50" y="794" width="6" height="88" rx="3" fill="#4da6ff" opacity="0.95"/>
+    <circle cx="92" cy="838" r="20" fill="#4da6ff" opacity="0.95"/>
+    <text x="92" y="845" text-anchor="middle" font-size="18" font-weight="900" fill="#0a1730">5</text>
+    <text x="128" y="826" font-size="16" font-weight="700" fill="#7ec8ff">Запрещено долго сидеть в недоступном месте</text>
+    <text x="128" y="848" font-size="12" fill="#b8cfe8">Сидеть за дверью которая не открывается из за вас долго нельзя,</text>
+    <text x="128" y="864" font-size="12" fill="#b8cfe8">максимум можно сидеть 3 минуты, по истечению таймера</text>
+    <text x="128" y="880" font-size="12" fill="#b8cfe8">выживший обязан выйти из укрытия.</text>
   </g>
 
-  <!-- Rule 5.1 -->
+  <!-- Rule 5.1: y=896, h=82 -->
   <g filter="url(#cardShadow)">
-    <rect x="75" y="868" width="750" height="48" rx="12" fill="url(#subGrad)" stroke="#4da6ff" stroke-width="1.2" stroke-dasharray="6,4"/>
-    <text x="105" y="890" font-size="14" font-weight="700" fill="#7ec8ff">5.1. Маньяк имеет право кидать гранаты под дверь</text>
-    <text x="105" y="908" font-size="12" fill="#b8cfe8">Если граната попала в комнату — вы сами виноваты.</text>
+    <rect x="75" y="896" width="750" height="82" rx="12" fill="url(#subGrad)" stroke="#4da6ff" stroke-width="1.2" stroke-dasharray="6,4"/>
+    <text x="105" y="920" font-size="14" font-weight="700" fill="#7ec8ff">5.1. Маньяк имеет право кидать гранаты под дверь</text>
+    <text x="105" y="938" font-size="12" fill="#b8cfe8">Если вы вышли и граната попала в вашу комнату, если маньяк</text>
+    <text x="105" y="954" font-size="12" fill="#b8cfe8">не закрывает вам проход то вы сами виноваты и вы жертва.</text>
   </g>
 
-  <!-- Rule 6 -->
+  <!-- Rule 6: y=992, h=88 -->
   <g filter="url(#cardShadow)">
-    <rect x="50" y="930" width="800" height="88" rx="14" fill="url(#cardGrad)" stroke="#7ec8ff" stroke-width="1.8"/>
-    <rect x="50" y="930" width="6" height="88" rx="3" fill="#7ec8ff" opacity="0.95"/>
-    <circle cx="92" cy="974" r="20" fill="#7ec8ff" opacity="0.95"/>
-    <text x="92" y="981" text-anchor="middle" font-size="18" font-weight="900" fill="#0a1730">6</text>
-    <text x="128" y="962" font-size="16" font-weight="700" fill="#7ec8ff">Убивать только ножами и пропами карты</text>
-    <text x="128" y="984" font-size="12" fill="#b8cfe8">Запрещено убивать выживших другими предметами кроме ножей</text>
-    <text x="128" y="1000" font-size="12" fill="#b8cfe8">(оружий ближнего боя) и пропами карты. В наказание маньяк</text>
-    <text x="128" y="1016" font-size="12" fill="#b8cfe8">будет галить второй раз или у выжившего будет вторая жизнь.</text>
+    <rect x="50" y="992" width="800" height="88" rx="14" fill="url(#cardGrad)" stroke="#7ec8ff" stroke-width="1.8"/>
+    <rect x="50" y="992" width="6" height="88" rx="3" fill="#7ec8ff" opacity="0.95"/>
+    <circle cx="92" cy="1036" r="20" fill="#7ec8ff" opacity="0.95"/>
+    <text x="92" y="1043" text-anchor="middle" font-size="18" font-weight="900" fill="#0a1730">6</text>
+    <text x="128" y="1024" font-size="16" font-weight="700" fill="#7ec8ff">Убивать только ножами и пропами карты</text>
+    <text x="128" y="1046" font-size="12" fill="#b8cfe8">Запрещено убивать выживших другими предметами кроме ножей</text>
+    <text x="128" y="1062" font-size="12" fill="#b8cfe8">(оружий ближнего боя) и пропами карты. В наказание маньяк</text>
+    <text x="128" y="1078" font-size="12" fill="#b8cfe8">будет галить второй раз или у выжившего будет вторая жизнь.</text>
   </g>
 
-  <!-- Rule 6.1 -->
+  <!-- Rule 6.1: y=1094, h=82 -->
   <g filter="url(#cardShadow)">
-    <rect x="75" y="1032" width="750" height="48" rx="12" fill="url(#subGrad)" stroke="#7ec8ff" stroke-width="1.2" stroke-dasharray="6,4"/>
-    <text x="105" y="1054" font-size="14" font-weight="700" fill="#7ec8ff">6.1. Если выживший сам виноват</text>
-    <text x="105" y="1072" font-size="12" fill="#b8cfe8">(бросился под гранату/пули) — маньяк не виноват.</text>
+    <rect x="75" y="1094" width="750" height="82" rx="12" fill="url(#subGrad)" stroke="#7ec8ff" stroke-width="1.2" stroke-dasharray="6,4"/>
+    <text x="105" y="1118" font-size="14" font-weight="700" fill="#7ec8ff">6.1. Если выживший сам виноват</text>
+    <text x="105" y="1136" font-size="12" fill="#b8cfe8">(бросился под гранату или под град пуль) то маньяк не виноват</text>
+    <text x="105" y="1152" font-size="12" fill="#b8cfe8">и выживший жертва или если его не коцали у него возможна</text>
+    <text x="105" y="1168" font-size="12" fill="#b8cfe8">вторая жизнь. (на усмотрение хоста)</text>
   </g>
 
-  <!-- Rule 7 -->
+  <!-- Rule 7: y=1190, h=88 -->
   <g filter="url(#cardShadow)">
-    <rect x="50" y="1094" width="800" height="74" rx="14" fill="url(#cardGrad)" stroke="#4da6ff" stroke-width="1.8"/>
-    <rect x="50" y="1094" width="6" height="74" rx="3" fill="#4da6ff" opacity="0.95"/>
-    <circle cx="92" cy="1131" r="20" fill="#4da6ff" opacity="0.95"/>
-    <text x="92" y="1138" text-anchor="middle" font-size="18" font-weight="900" fill="#0a1730">7</text>
-    <text x="128" y="1120" font-size="16" font-weight="700" fill="#7ec8ff">Молоток не по назначению</text>
-    <text x="128" y="1142" font-size="12" fill="#b8cfe8">Запрещено создавать лестницы и непроходимые, неломающиеся</text>
-    <text x="128" y="1158" font-size="12" fill="#b8cfe8">баррикады. Маньяк может сломать их своим молотком.</text>
+    <rect x="50" y="1190" width="800" height="88" rx="14" fill="url(#cardGrad)" stroke="#4da6ff" stroke-width="1.8"/>
+    <rect x="50" y="1190" width="6" height="88" rx="3" fill="#4da6ff" opacity="0.95"/>
+    <circle cx="92" cy="1234" r="20" fill="#4da6ff" opacity="0.95"/>
+    <text x="92" y="1241" text-anchor="middle" font-size="18" font-weight="900" fill="#0a1730">7</text>
+    <text x="128" y="1222" font-size="16" font-weight="700" fill="#7ec8ff">Молоток не по назначению</text>
+    <text x="128" y="1244" font-size="12" fill="#b8cfe8">Запрещено создавать лестницы и непроходимые, неломающиеся</text>
+    <text x="128" y="1260" font-size="12" fill="#b8cfe8">баррикады. В наказание баррикады маньяк может сломать</text>
+    <text x="128" y="1276" font-size="12" fill="#b8cfe8">молотком (своим, выданным, но не может пользоваться им как баррикадами)</text>
   </g>
 
 </svg>
